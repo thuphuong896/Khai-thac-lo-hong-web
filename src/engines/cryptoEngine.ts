@@ -211,8 +211,8 @@ export const SAMPLE_STORED_ACCOUNTS: SampleStoredAccount[] = [
     bcryptHash: buildSimulatedBcrypt('123456', 'p2L7cN4tR8wQ1mK9xV3yZu').fullHash,
   },
   {
-    username: 'minh_an',
-    displayName: 'Nguyễn Minh An',
+    username: 'my_van',
+    displayName: 'Chu Thị Mỹ Vân',
     plainPassword: 'sv@2026',
     md5Hash: md5('sv@2026'),
     bcryptHash: buildSimulatedBcrypt('sv@2026', 'm4Z1wQ9rH6nB2xL5jP8vKe').fullHash,
