@@ -57,9 +57,9 @@ export const LAB_USERS_TABLE: UserRecord[] = [
   },
   {
     id: '3',
-    username: 'minh_an',
-    displayName: 'Nguyễn Minh An',
-    email: 'an.nm@websecuritylab.local',
+    username: 'my_van',
+    displayName: 'Chu Thị Mỹ Vân',
+    email: 'van.ct@websecuritylab.local',
     password: 'sv@2026',
     passwordHash: '$2b$12$m4Z1wQ9rH6nB2xL5jP8vKeW1Q9r (bcrypt)',
     role: 'user',
@@ -67,8 +67,8 @@ export const LAB_USERS_TABLE: UserRecord[] = [
   {
     id: '4',
     username: 'thu_phuong',
-    displayName: 'Trần Thu Phương',
-    email: 'phuong.tt@websecuritylab.local',
+    displayName: 'Bùi Thu Phương',
+    email: 'phuong.bt@websecuritylab.local',
     password: 'phuong#99',
     passwordHash: '$2b$12$q8R3vT7yM1kN5pL2wX9zBcR3vT7y (bcrypt)',
     role: 'user',
