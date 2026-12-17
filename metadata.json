@@ -1,6 +1,0 @@
-{
-  "name": "SecLab Edu — Mô phỏng Khai thác & Phòng chống Lỗ hổng Web",
-  "description": "Phòng thí nghiệm tương tác mô phỏng khai thác và phòng chống 3 lỗ hổng web tiêu biểu: SQL Injection, Cross-Site Scripting (XSS) và Cross-Site Request Forgery (CSRF).",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
