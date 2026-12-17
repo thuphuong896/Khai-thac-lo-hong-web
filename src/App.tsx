@@ -80,7 +80,7 @@ function parseRouteFromLocation(): LabPageId {
 const INITIAL_COMMENTS: LabComment[] = [
   {
     id: 'c1',
-    author: 'Nguyễn Minh An',
+    author: 'Chu Thị Mỹ Vân',
     role: 'Thành viên',
     time: '09:15',
     content:
@@ -88,7 +88,7 @@ const INITIAL_COMMENTS: LabComment[] = [
   },
   {
     id: 'c2',
-    author: 'Trần Thu Phương',
+    author: 'Bùi Thu Phương',
     role: 'Thành viên',
     time: '09:40',
     content:
