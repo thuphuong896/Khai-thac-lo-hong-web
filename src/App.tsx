@@ -106,8 +106,8 @@ export default function App() {
   const [activePage, setActivePage] = useState<LabPageId>(initialPage);
 
   const [currentUser, setCurrentUser] = useState<LabUser | null>({
-    username: 'nguyen_nhai',
-    displayName: 'Nguyễn Thị Nhài',
+    username: 'thu_phuong',
+    displayName: 'Bùi Thu Phương',
     role: 'user',
   });
 
